@@ -7,7 +7,7 @@ const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
 interface Summary {
   totalDeposited: number;
   totalWithdrawn: number;
-  feesEarned: number;
+  assetsValue: number;
   netProfit: number;
   incomeLast30Days: number;
   incomeLast90Days: number;
@@ -139,8 +139,8 @@ function App() {
                   <value>{formatUSD(summary.totalWithdrawn)}</value>
                 </div>
                 <div className="metric">
-                  <label>Fees Earned</label>
-                  <value className="positive">{formatUSD(summary.feesEarned)}</value>
+                  <label>Assets Value</label>
+                  <value className="positive">{formatUSD(summary.assetsValue)}</value>
                 </div>
                 <div className="metric">
                   <label>Net Profit</label>
@@ -157,7 +157,7 @@ function App() {
                   <value>{formatUSD(summary.incomeLast90Days)}</value>
                 </div>
                 <div className="metric">
-                  <label>APR (30d Annualized)</label>
+                  <label>Annual Yield</label>
                   <value>{summary.apr30d.toFixed(2)}%</value>
                 </div>
                 <div className="metric">
