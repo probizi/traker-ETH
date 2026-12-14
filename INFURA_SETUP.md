@@ -51,12 +51,12 @@ This guide will help you set up Infura RPC for fast and reliable blockchain inde
 ## Step 4: Copy Your Endpoint
 
 1. Find the **HTTPS** endpoint
-2. It looks like: `https://arbitrum-mainnet.infura.io/v3/abc123def456...`
+2. It looks like: `https://arbitrum-mainnet.infura.io/v3/YOUR_INFURA_KEY_HERE`
 3. **Copy this entire URL** (including the key at the end)
 
 Example:
 ```
-https://arbitrum-mainnet.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456789
+https://arbitrum-mainnet.infura.io/v3/YOUR_INFURA_KEY_HERE
 ```
 
 ---
@@ -83,7 +83,7 @@ https://arbitrum-mainnet.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456789
 
 4. Replace `YOUR_INFURA_KEY_HERE` with your actual endpoint:
    ```bash
-   ARB_RPC_URL=https://arbitrum-mainnet.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456789
+   ARB_RPC_URL=https://arbitrum-mainnet.infura.io/v3/YOUR_INFURA_KEY_HERE
    START_BLOCK=150000000
    ```
 

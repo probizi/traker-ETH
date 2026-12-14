@@ -1,14 +1,17 @@
 # 🚀 ГОТОВО К ЗАПУСКУ!
 
-Проект уже настроен с вашим Infura ключом. Просто запустите!
+Для запуска укажите свой RPC-адрес в локальном файле `.env`.
 
 ## ⚡ Быстрый старт (1 минута)
 
 ### Шаг 1: Распакуйте
 ```bash
-unzip crypto-income-tracker-configured.zip
+unzip crypto-income-tracker-ready.zip
 cd crypto-income-tracker
+cp .env.example .env
 ```
+
+Перед запуском замените значение `ARB_RPC_URL` в `.env` на адрес вашего провайдера. Храните этот файл локально.
 
 ### Шаг 2: Запустите
 ```bash
@@ -26,7 +29,7 @@ http://localhost:3000
 
 ## ✅ Что уже настроено:
 
-- ✅ Infura API ключ подключён
+- Укажите свой ключ Infura
 - ✅ START_BLOCK установлен на 150000000 (быстрая индексация)
 - ✅ База данных настроена
 - ✅ Все порты сконфигурированы
@@ -133,7 +136,7 @@ docker compose up --build
 2. New Project → Deploy from GitHub
 3. Добавьте переменные окружения:
    ```
-   ARB_RPC_URL=https://arbitrum-mainnet.infura.io/v3/54fa817becfa4fb58b1ed3398f9a7e1b
+   ARB_RPC_URL=https://arbitrum-mainnet.infura.io/v3/YOUR_INFURA_KEY_HERE
    START_BLOCK=150000000
    ```
 4. Railway автоматически развернёт проект!
@@ -165,7 +168,7 @@ netstat -ano | findstr :3000  # Windows
 ```
 
 ### Медленная индексация
-**Решение:** Уже настроено! Используется Infura + START_BLOCK=150000000
+**Решение:** Проверьте настройки Infura и START_BLOCK=150000000.
 
 ---
 
